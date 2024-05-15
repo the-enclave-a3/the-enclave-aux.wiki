@@ -48,7 +48,10 @@ Files for new pieces of equipment are added in a new folder, sorted into the app
         * `camo1_co.paa`
         * `camo2_co.paa`
 
-Eg. for a new helmet called `mandoad_traditional`, the corresponding texture file would be `addons\equipment_example\data\mandoad_traditional\camo1_co.paa`.
+
+#### Example
+
+For a new helmet called `mandoad_traditional`, the corresponding texture file would be `addons\equipment_example\data\mandoad_traditional\camo1_co.paa`.
 
 ### Macros
 
