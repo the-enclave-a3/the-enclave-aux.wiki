@@ -1,27 +1,5 @@
 # The Enclave - Aux
 
-- [The Enclave - Aux](#the-enclave---aux)
-  - [Introduction](#introduction)
-  - [Set up Build Environment](#set-up-build-environment)
-  - [Contribute](#contribute)
-  - [Equipment - Structure \& Macros](#equipment---structure--macros)
-    - [File Structure](#file-structure)
-    - [Macros](#macros)
-      - [Helmets](#helmets)
-      - [Vests/Armours](#vestsarmours)
-      - [Uniforms](#uniforms)
-      - [Units](#units)
-      - [NVGs](#nvgs)
-      - [Facewear](#facewear)
-      - [Backpacks](#backpacks)
-      - [Example](#example)
-    - [ACE Extended Arsenal](#ace-extended-arsenal)
-      - [Example](#example-1)
-    - [Arsenal Whitelist](#arsenal-whitelist)
-    - [Groundholder](#groundholder)
-      - [Example](#example-2)
-
-
 ## Introduction
 
 This wiki page will contain information pertaining to helping with development on The Enclave - Aux.
