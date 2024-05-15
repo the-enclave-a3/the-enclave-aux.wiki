@@ -273,13 +273,25 @@ To register the ACE Extended Arsenal binding for a new helmet `mandoad_tradition
 
 To make a new piece of equipment available in the whitelisted arsenals, it must be added to the arsenal type's whitelist. These whitelists are defined within the `arsenal` addon, inside of the folder `Whitelists`.
 
-Find the appropriate whitelist file within and navigate to the equipment type's class (facewear and NVGs are added in the `Items` category). Depending on the type of equipment being added, add the following line:
-* Helmets: `MACRO_WHITELIST(GHELMET(var_classname));`
-* Vests: `MACRO_WHITELIST(GVEST(var_classname));`
-* Uniforms: `MACRO_WHITELIST(GUNIFORM(var_classname));`
-* NVG: `MACRO_WHITELIST(GNVG(var_classname));`
-* Facewear: `MACRO_WHITELIST(GFACEWEAR(var_classname));`
-* Backpacks: `MACRO_WHITELIST(GBACKPACK(var_classname));`
+Find the appropriate whitelist file within and navigate to the equipment type's class (NVGs are added in the `Items` category). Depending on the type of equipment being added, add the following line:
+* Helmets: `MACRO_WHITELIST(EGHELMET(equipment_example,var_classname));`
+* Vests: `MACRO_WHITELIST(EGVEST(equipment_example,var_classname));`
+* Uniforms: `MACRO_WHITELIST(EGUNIFORM(equipment_example,var_classname));`
+* NVG: `MACRO_WHITELIST(EGNVG(equipment_example,var_classname));`
+* Facewear: `MACRO_WHITELIST(EGFACEWEAR(equipment_example,var_classname));`
+* Backpacks: `MACRO_WHITELIST(EGBACKPACK(equipment_example,var_classname));`
+Where `equipment_example` is the addon that the piece of equipment was added to.
+
+#### Example
+
+To add a new helmet `mandoad_traditional` to the Common arsenal whitelist, we would need to add the following to `addons\arsenal\Whitelists\Common.hpp`:
+```cpp
+//...
+class Headhear {
+    MACRO_WHITELIST(EGHELMET(equipment_example,mandoad_traditional)); // <--- added line
+};
+//...
+```
 
 ### Groundholder
 
